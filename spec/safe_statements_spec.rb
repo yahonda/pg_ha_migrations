@@ -3388,7 +3388,7 @@ RSpec.describe PgHaMigrations::SafeStatements do
 
             expect do
               migration.suppress_messages { migration.migrate(:up) }
-            end.to raise_error(ActiveRecord::StatementInvalid, /Given table is not managed by this extention: public.foos3/)
+            end.to raise_error(ActiveRecord::StatementInvalid, /Given table is not managed by this exten[st]ion: public.foos3/)
           end
         end
       end
